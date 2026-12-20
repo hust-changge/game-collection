@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小游戏合集</title>
+<meta name="claude:search" content="九款原创竖屏与横屏小游戏的合集页，每款配海报、一句话玩法和试玩二维码。可以按类型筛选，点二维码放大后用手机扫码进入网页试玩。版式像游乐场摊位海报墙，红底白卡、手写感标题。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ec4434,#3b1113);--card:light-dark(#fff,#211416);--ink:light-dark(#1f1717,#f6ecea);--soft:light-dark(#6b5b59,#c9b4b1);--hi:light-dark(#fff,#f6ecea);--acc:#1fa7f0;--chip:light-dark(#ffffff33,#ffffff1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"ZCOOL KuaiLe","Noto Sans SC",sans-serif;font-weight:400;line-height:1.05;margin:0}
+header{color:var(--hi);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center}
+header h1{font-size:clamp(40px,6vw,64px)}
+header p{font-size:17px;max-width:30em;margin:14px 0 0;opacity:.92}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
+.stats b{display:block;font:400 40px/1 "ZCOOL KuaiLe",sans-serif}
+.stats span{font-size:14px;opacity:.85}
+.fan{position:relative;height:clamp(260px,34vw,420px)}
+.fan img{position:absolute;bottom:0;width:30%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:4px solid #fff;box-shadow:0 14px 30px #0005;transform-origin:50% 120%}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+nav button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid #fff9;background:var(--chip);color:var(--hi);cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:#c7281b;border-color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:clamp(14px,2vw,24px)}
+article{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 24px #0003}
+article>img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h3{font-size:28px}
+.tag{font-size:13px;font-weight:700;color:#fff;background:var(--c);padding:2px 10px;border-radius:99px;white-space:nowrap}
+.body p{margin:0;color:var(--soft);font-size:15px}
+.meta{font-size:13px;color:var(--soft)}
+.play{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-top:auto;padding-top:12px;border-top:1px dashed light-dark(#e4d6d4,#4a3436)}
+.qr{width:96px;height:96px;padding:4px;background:#fff;border-radius:10px;border:0;cursor:zoom-in;display:grid;place-items:center}
+.qr svg{width:100%;height:100%}
+.play a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:#ec4434;color:#fff;font-weight:700;text-decoration:none;justify-self:start}
+.play small{display:block;font-size:13px;color:var(--soft);margin-top:6px}
+footer{color:var(--hi);font-size:14px;opacity:.9}
+dialog{border:0;border-radius:22px;padding:0;max-width:min(92vw,420px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#000a}
+.dlg{padding:22px;text-align:center}
+.dlg .big{background:#fff;border-radius:14px;padding:12px;margin:14px auto;width:min(100%,300px)}
+.dlg .big svg{width:100%;height:auto;display:block}
+.dlg p{margin:0;color:var(--soft);font-size:14px;overflow-wrap:anywhere}
+.dlg button{font:inherit;min-height:44px;padding:0 22px;margin-top:16px;border-radius:12px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr)}.fan{order:-1;height:clamp(220px,62vw,340px)}}
+@media(prefers-reduced-motion:no-preference){article{transition:transform .2s}article:hover{transform:translateY(-4px)}}
+</style>
+</head>
+<body>
+<section class="band">
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>小游戏合集</h1>
+        <p>九款原创小游戏，从牌局构筑到荒野生存。每张卡片都有试玩二维码，手机扫一扫就能在浏览器里开玩，不用安装。</p>
+        <div class="stats">
+          <div><b>9</b><span>款游戏</span></div>
+          <div><b>8</b><span>款带微信小游戏工程</span></div>
+          <div><b>4</b><span>种类型</span></div>
+        </div>
+        <nav id="filters" aria-label="按类型筛选"></nav>
+      </div>
+      <div class="fan" id="fan" aria-hidden="true"></div>
+    </header>
+  </div>
+</section>
+<section class="band" style="padding-top:0">
+  <div class="wrap"><div id="grid"></div></div>
+</section>
+<section class="band" style="padding-top:0">
+  <footer class="wrap">点二维码可放大扫码。试玩进度保存在各自设备的浏览器里，不会跨设备同步。微信小游戏版尚未上架。</footer>
+</section>
+<dialog id="dlg"><div class="dlg"><h3 id="dTitle"></h3><div class="big" id="dQr"></div><p id="dUrl"></p><button id="dClose" type="button">关闭</button></div></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+const types={c:["策略构筑","#7a3fd1"],a:["动作射击","#e07a00"],s:["生存肉鸽","#2f7d4a"],p:["休闲解谜","#1b8fd6"]};
+const games=[
+ {id:"night",n:"夜市牌局",t:"c",d:"扑克构筑闯关：打过五条街十场牌局，每条街末尾有首领。16 件灵物两两成方，共 120 种组合。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/night-market-cards/"},
+ {id:"jiegelei",n:"道友，借个雷",t:"c",d:"三分钟引雷斩妖，六种法诀可以合招。",m:"网页版",u:"https://hust-changge.github.io/jiegelei/"},
+ {id:"raccoon",n:"浣熊突围",t:"a",d:"西部生存射击：浣熊警长闯过八波围攻，打败铁甲蝎王和仙人掌王，之后进入月夜峡谷无尽战。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/raccoon-breakout/"},
+ {id:"miao",n:"喵王别眨眼",t:"a",d:"单指调度三只猫守海港：捞鱼、招弓手、开炮，关键时刻召唤锦鲤。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/miao-watch/"},
+ {id:"soda",n:"汽水飞车",t:"a",d:"单指换道，集满五格汽水喷射超车，从第 8 名追到第 1 名。三条赛道、六辆车，一局约一分钟。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/soda-rush/"},
+ {id:"wulin",n:"雾林余火",t:"s",d:"四季荒野生存：采集、狩猎、制作，每个黎明换季，击败四位首领达成四季征服。",m:"横屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/wulin-yuhuo/"},
+ {id:"star",n:"这也能抓？！无尽星海",t:"s",d:"抓取肉鸽：拖动瞄准、松手下爪，闯关之外还能选一套改装开无尽模式。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/star-claw-endless/"},
+ {id:"nuonuo",n:"挪挪果汁铺",t:"p",d:"拖动整行整列水果三消，限定步数收齐原料。15 份订单共 45 颗星，每三单解锁一杯果汁。",m:"竖屏 · 微信小游戏 + 网页",u:"https://nuonuo-juice-66d13a4aed.pplingo-2949.chatgpt.site"},
+ {id:"cat",n:"猫睡床，我睡哪？",t:"p",d:"把熟睡的猫挪出黄框，给困到睁不开眼的人腾床位。四章共 48 关，全部开放。",m:"竖屏 · 微信小游戏 + 网页",u:"https://runjs.work/s/237e18638a"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const qr=(u,cell)=>{try{const q=qrcode(0,"M");q.addData(u);q.make();return q.createSvgTag({cellSize:cell,margin:2,scalable:true})}catch(e){return '<span style="font-size:12px;color:#555">二维码加载失败</span>'}};
+const grid=document.getElementById("grid"),fan=document.getElementById("fan"),nav=document.getElementById("filters");
+grid.innerHTML=games.map(g=>`<article data-t="${g.t}">
+ <img src="p/${g.id}.jpg" alt="${esc(g.n)} 海报" loading="lazy" width="720" height="960">
+ <div class="body">
+  <div class="top"><h3>${esc(g.n)}</h3><span class="tag" style="--c:${types[g.t][1]}">${types[g.t][0]}</span></div>
+  <p>${esc(g.d)}</p>
+  <div class="meta">${esc(g.m)}</div>
+  <div class="play"><button class="qr" type="button" data-id="${g.id}" aria-label="放大 ${esc(g.n)} 的试玩二维码">${qr(g.u,3)}</button>
+   <div><a href="${esc(g.u)}" target="_blank" rel="noopener">打开试玩</a><small>手机扫码直接玩</small></div></div>
+ </div></article>`).join("");
+const pick=["miao","night","raccoon","soda","nuonuo"],rot=[-16,-8,0,8,16],left=[2,17,35,53,68];
+fan.innerHTML=pick.map((id,i)=>`<img src="p/${id}.jpg" alt="" style="left:${left[i]}%;transform:rotate(${rot[i]}deg) translateY(${Math.abs(rot[i])*0.9}px);z-index:${i==2?5:5-Math.abs(i-2)}">`).join("");
+const opts=[["all","全部"],...Object.entries(types).map(([k,v])=>[k,v[0]])];
+nav.innerHTML=opts.map(([k,l],i)=>`<button type="button" data-f="${k}" aria-pressed="${i==0}">${l}</button>`).join("");
+nav.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const f=b.dataset.f;
+ nav.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));
+ grid.querySelectorAll("article").forEach(a=>a.hidden=!(f=="all"||a.dataset.t==f));
+ try{localStorage.setItem("gc-filter",f)}catch(e){}});
+try{const f=localStorage.getItem("gc-filter");if(f&&f!="all")nav.querySelector(`[data-f="${f}"]`)?.click()}catch(e){}
+const dlg=document.getElementById("dlg");
+grid.addEventListener("click",e=>{const b=e.target.closest(".qr");if(!b)return;const g=games.find(x=>x.id==b.dataset.id);
+ document.getElementById("dTitle").textContent=g.n;document.getElementById("dQr").innerHTML=qr(g.u,8);document.getElementById("dUrl").textContent=g.u;dlg.showModal()});
+document.getElementById("dClose").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target==dlg)dlg.close()});
+addEventListener("claude:export",e=>e.detail.setRows("#grid",games.map(g=>({"游戏":g.n,"类型":types[g.t][0],"玩法":g.d,"平台":g.m,"试玩链接":g.u}))));
+}
+</script>
+</body>
+</html>
