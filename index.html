@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小游戏合集</title>
 <meta name="claude:search" content="九款原创竖屏与横屏小游戏的合集页，每款配海报、一句话玩法和试玩二维码。可以按类型筛选，点二维码放大后用手机扫码进入网页试玩。版式像游乐场摊位海报墙，红底白卡、手写感标题。">
@@ -17,6 +18,7 @@ img{max-width:100%;display:block}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 h1,h2,h3{font-family:"ZCOOL KuaiLe","Noto Sans SC",sans-serif;font-weight:400;line-height:1.05;margin:0}
+.band:first-of-type{overflow-x:clip}
 header{color:var(--hi);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center}
 header h1{font-size:clamp(40px,6vw,64px)}
 header p{font-size:17px;max-width:30em;margin:14px 0 0;opacity:.92}
@@ -31,6 +33,7 @@ nav button[aria-pressed=true]{background:#fff;color:#c7281b;border-color:#fff}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:clamp(14px,2vw,24px)}
 article{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 24px #0003}
+article[hidden]{display:none}
 article>img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
@@ -40,15 +43,15 @@ h3{font-size:28px}
 .meta{font-size:13px;color:var(--soft)}
 .play{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-top:auto;padding-top:12px;border-top:1px dashed light-dark(#e4d6d4,#4a3436)}
 .qr{width:96px;height:96px;padding:4px;background:#fff;border-radius:10px;border:0;cursor:zoom-in;display:grid;place-items:center}
-.qr svg{width:100%;height:100%}
+.qr img{width:100%;height:100%}
 .play a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:#ec4434;color:#fff;font-weight:700;text-decoration:none;justify-self:start}
 .play small{display:block;font-size:13px;color:var(--soft);margin-top:6px}
 footer{color:var(--hi);font-size:14px;opacity:.9}
-dialog{border:0;border-radius:22px;padding:0;max-width:min(92vw,420px);background:var(--card);color:var(--ink)}
+dialog{width:min(92vw,380px);border:0;border-radius:22px;padding:0;max-width:min(92vw,420px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:#000a}
 .dlg{padding:22px;text-align:center}
 .dlg .big{background:#fff;border-radius:14px;padding:12px;margin:14px auto;width:min(100%,300px)}
-.dlg .big svg{width:100%;height:auto;display:block}
+.dlg .big img{width:100%;height:auto;display:block}
 .dlg p{margin:0;color:var(--soft);font-size:14px;overflow-wrap:anywhere}
 .dlg button{font:inherit;min-height:44px;padding:0 22px;margin-top:16px;border-radius:12px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
 @media(max-width:760px){header{grid-template-columns:minmax(0,1fr)}.fan{order:-1;height:clamp(220px,62vw,340px)}}
@@ -81,7 +84,7 @@ dialog::backdrop{background:#000a}
 </section>
 <dialog id="dlg"><div class="dlg"><h3 id="dTitle"></h3><div class="big" id="dQr"></div><p id="dUrl"></p><button id="dClose" type="button">关闭</button></div></dialog>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+
 <script>
 {
 const types={c:["策略构筑","#7a3fd1"],a:["动作射击","#e07a00"],s:["生存肉鸽","#2f7d4a"],p:["休闲解谜","#1b8fd6"]};
@@ -97,7 +100,7 @@ const games=[
  {id:"cat",n:"猫睡床，我睡哪？",t:"p",d:"把熟睡的猫挪出黄框，给困到睁不开眼的人腾床位。四章共 48 关，全部开放。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/cat-bed/"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const qr=(u,cell)=>{try{const q=qrcode(0,"M");q.addData(u);q.make();return q.createSvgTag({cellSize:cell,margin:2,scalable:true})}catch(e){return '<span style="font-size:12px;color:#555">二维码加载失败</span>'}};
+const qr=g=>`<img src="qr/${g.id}.svg" alt="${esc(g.n)} 试玩二维码" width="300" height="300">`;
 const grid=document.getElementById("grid"),fan=document.getElementById("fan"),nav=document.getElementById("filters");
 grid.innerHTML=games.map(g=>`<article data-t="${g.t}">
  <img src="p/${g.id}.jpg" alt="${esc(g.n)} 海报" loading="lazy" width="720" height="960">
@@ -105,7 +108,7 @@ grid.innerHTML=games.map(g=>`<article data-t="${g.t}">
   <div class="top"><h3>${esc(g.n)}</h3><span class="tag" style="--c:${types[g.t][1]}">${types[g.t][0]}</span></div>
   <p>${esc(g.d)}</p>
   <div class="meta">${esc(g.m)}</div>
-  <div class="play"><button class="qr" type="button" data-id="${g.id}" aria-label="放大 ${esc(g.n)} 的试玩二维码">${qr(g.u,3)}</button>
+  <div class="play"><button class="qr" type="button" data-id="${g.id}" aria-label="放大 ${esc(g.n)} 的试玩二维码">${qr(g)}</button>
    <div><a href="${esc(g.u)}" target="_blank" rel="noopener">打开试玩</a><small>手机扫码直接玩</small></div></div>
  </div></article>`).join("");
 const pick=["miao","night","raccoon","soda","nuonuo"],rot=[-16,-8,0,8,16],left=[2,17,35,53,68];
@@ -119,7 +122,7 @@ nav.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return
 try{const f=localStorage.getItem("gc-filter");if(f&&f!="all")nav.querySelector(`[data-f="${f}"]`)?.click()}catch(e){}
 const dlg=document.getElementById("dlg");
 grid.addEventListener("click",e=>{const b=e.target.closest(".qr");if(!b)return;const g=games.find(x=>x.id==b.dataset.id);
- document.getElementById("dTitle").textContent=g.n;document.getElementById("dQr").innerHTML=qr(g.u,8);document.getElementById("dUrl").textContent=g.u;dlg.showModal()});
+ document.getElementById("dTitle").textContent=g.n;document.getElementById("dQr").innerHTML=qr(g);document.getElementById("dUrl").textContent=g.u;dlg.showModal()});
 document.getElementById("dClose").addEventListener("click",()=>dlg.close());
 dlg.addEventListener("click",e=>{if(e.target==dlg)dlg.close()});
 addEventListener("claude:export",e=>e.detail.setRows("#grid",games.map(g=>({"游戏":g.n,"类型":types[g.t][0],"玩法":g.d,"平台":g.m,"试玩链接":g.u}))));

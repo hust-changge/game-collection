@@ -16,4 +16,4 @@
 | 挪挪果汁铺 | 休闲解谜 | https://hust-changge.github.io/nuonuo-juice/ |
 | 猫睡床，我睡哪？ | 休闲解谜 | https://hust-changge.github.io/cat-bed/ |
 
-纯静态页面，`index.html` 加 `p/` 目录下的海报，无需构建。
+页面无需构建。海报存放在 `p/`，试玩二维码存放在 `qr/`。更换试玩地址时，同步更新本表和 `index.html` 中的链接，再用新地址生成同名 SVG 二维码。
