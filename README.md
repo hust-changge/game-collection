@@ -13,7 +13,7 @@
 | 汽水飞车 | 动作射击 | https://hust-changge.github.io/soda-rush/ |
 | 雾林余火 | 生存肉鸽 | https://hust-changge.github.io/wulin-yuhuo/ |
 | 这也能抓？！无尽星海 | 生存肉鸽 | https://hust-changge.github.io/star-claw-endless/ |
-| 挪挪果汁铺 | 休闲解谜 | https://nuonuo-juice-66d13a4aed.pplingo-2949.chatgpt.site |
-| 猫睡床，我睡哪？ | 休闲解谜 | https://runjs.work/s/237e18638a |
+| 挪挪果汁铺 | 休闲解谜 | https://hust-changge.github.io/nuonuo-juice/ |
+| 猫睡床，我睡哪？ | 休闲解谜 | https://hust-changge.github.io/cat-bed/ |
 
 纯静态页面，`index.html` 加 `p/` 目录下的海报，无需构建。

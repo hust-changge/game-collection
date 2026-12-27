@@ -93,8 +93,8 @@ const games=[
  {id:"soda",n:"汽水飞车",t:"a",d:"单指换道，集满五格汽水喷射超车，从第 8 名追到第 1 名。三条赛道、六辆车，一局约一分钟。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/soda-rush/"},
  {id:"wulin",n:"雾林余火",t:"s",d:"四季荒野生存：采集、狩猎、制作，每个黎明换季，击败四位首领达成四季征服。",m:"横屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/wulin-yuhuo/"},
  {id:"star",n:"这也能抓？！无尽星海",t:"s",d:"抓取肉鸽：拖动瞄准、松手下爪，闯关之外还能选一套改装开无尽模式。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/star-claw-endless/"},
- {id:"nuonuo",n:"挪挪果汁铺",t:"p",d:"拖动整行整列水果三消，限定步数收齐原料。15 份订单共 45 颗星，每三单解锁一杯果汁。",m:"竖屏 · 微信小游戏 + 网页",u:"https://nuonuo-juice-66d13a4aed.pplingo-2949.chatgpt.site"},
- {id:"cat",n:"猫睡床，我睡哪？",t:"p",d:"把熟睡的猫挪出黄框，给困到睁不开眼的人腾床位。四章共 48 关，全部开放。",m:"竖屏 · 微信小游戏 + 网页",u:"https://runjs.work/s/237e18638a"}
+ {id:"nuonuo",n:"挪挪果汁铺",t:"p",d:"拖动整行整列水果三消，限定步数收齐原料。15 份订单共 45 颗星，每三单解锁一杯果汁。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/nuonuo-juice/"},
+ {id:"cat",n:"猫睡床，我睡哪？",t:"p",d:"把熟睡的猫挪出黄框，给困到睁不开眼的人腾床位。四章共 48 关，全部开放。",m:"竖屏 · 微信小游戏 + 网页",u:"https://hust-changge.github.io/cat-bed/"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const qr=(u,cell)=>{try{const q=qrcode(0,"M");q.addData(u);q.make();return q.createSvgTag({cellSize:cell,margin:2,scalable:true})}catch(e){return '<span style="font-size:12px;color:#555">二维码加载失败</span>'}};
